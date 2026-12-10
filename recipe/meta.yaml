@@ -1,5 +1,5 @@
 {% set name = "sagemaker-core" %}
-{% set version = "2.31.0" %}
+{% set version = "2.32.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sagemaker_core-{{ version }}.tar.gz
-  sha256: 499b8387b72e3c21d2cccbf255b5432158af323b880494787383de403d5aa135
+  sha256: ad194361874c97bb1feb82a3d4cc80d4e2f68bf0e8b3a324f2112e07d26f1fbf
 
 build:
   noarch: python
