@@ -1,5 +1,5 @@
 {% set name = "sagemaker-core" %}
-{% set version = "2.32.0" %}
+{% set version = "2.34.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sagemaker_core-{{ version }}.tar.gz
-  sha256: ad194361874c97bb1feb82a3d4cc80d4e2f68bf0e8b3a324f2112e07d26f1fbf
+  sha256: 24b165b43dc89298719c5383b09ede0483d2bba643c766d7e07901d65ed3fe2c
 
 build:
   noarch: python
@@ -22,7 +22,7 @@ requirements:
   run:
     - cryptography >=46.0.0
     - python >={{ python_min }}
-    - boto3 >=1.43.90,<2.0.0
+    - boto3 >=1.45.0,<2.0.0
     - pydantic >=2.0.0,<3.0.0
     - pyyaml >=6.0,<7.0
     - jsonschema <5.0.0
